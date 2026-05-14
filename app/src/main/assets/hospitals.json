@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "District General Hospital",
+    "district": "Bangalore",
+    "type": "Government",
+    "contact": "080-1234567",
+    "address": "Main Road, Majestic, Bangalore",
+    "schemesAccepted": ["Ayushman Bharat (PM-JAY)", "State Health Insurance Scheme"]
+  },
+  {
+    "id": 2,
+    "name": "City Care Private Ltd",
+    "district": "Bangalore",
+    "type": "Private",
+    "contact": "080-7654321",
+    "address": "Indiranagar, Bangalore",
+    "schemesAccepted": ["State Health Insurance Scheme"]
+  },
+  {
+    "id": 3,
+    "name": "Cauvery Medical Center",
+    "district": "Mysore",
+    "type": "Private",
+    "contact": "0821-1122334",
+    "address": "Siddhartha Layout, Mysore",
+    "schemesAccepted": ["Ayushman Bharat (PM-JAY)"]
+  },
+  {
+    "id": 4,
+    "name": "Government Civil Hospital",
+    "district": "Mysore",
+    "type": "Government",
+    "contact": "0821-9988776",
+    "address": "KRS Road, Mysore",
+    "schemesAccepted": ["Ayushman Bharat (PM-JAY)", "State Health Insurance Scheme"]
+  }
+]

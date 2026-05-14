@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Ayushman Bharat (PM-JAY)",
+    "description": "Provides free health cover of Rs. 5 Lakh per family per year for secondary and tertiary care hospitalization.",
+    "incomeLimit": 0,
+    "needsBPL": true,
+    "documents": ["Aadhaar Card", "BPL Ration Card", "Income Certificate"]
+  },
+  {
+    "id": 2,
+    "name": "State Health Insurance Scheme",
+    "description": "Comprehensive health insurance for low to middle-income families covering major surgeries.",
+    "incomeLimit": 150000,
+    "needsBPL": false,
+    "documents": ["Aadhaar Card", "Income Certificate", "Residence Proof"]
+  },
+  {
+    "id": 3,
+    "name": "Senior Citizen Health Support",
+    "description": "Additional medical grants and free checkups for families with members above 60 years.",
+    "incomeLimit": 300000,
+    "needsBPL": false,
+    "documents": ["Aadhaar Card", "Age Proof (Senior Citizen)", "Residence Proof"]
+  }
+]
